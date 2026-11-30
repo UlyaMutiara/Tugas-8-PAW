@@ -23,7 +23,7 @@ export function Navbar() {
             <Film size={20} />
           </span>
           <span className="navbar__title">
-            Sine<strong>Loka</strong>
+            CineList<strong></strong>
           </span>
         </Link>
 
