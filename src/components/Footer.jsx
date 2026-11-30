@@ -8,7 +8,7 @@ export function Footer() {
         <div className="footer__brand">
           <Film size={18} />
           <span>
-            <strong>Tugas-8-PAW</strong> — Katalog Film Interaktif berbasis React &amp; OMDb API
+            <strong>SineLoka</strong> — Katalog Film Interaktif berbasis React &amp; OMDb API
           </span>
         </div>
 

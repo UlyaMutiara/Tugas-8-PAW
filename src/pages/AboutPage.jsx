@@ -9,7 +9,7 @@ export function AboutPage() {
     <div className="page-stack">
       <section className="page-header">
         <div>
-          <h1>Tentang Aplikasi Tugas-8-PAW</h1>
+          <h1>Tentang Aplikasi SineLoka</h1>
           <p>
             Aplikasi katalog film interaktif berbasis React + Vite yang terintegrasi dengan OMDb
             Public API.

@@ -1,4 +1,4 @@
-# Tugas-8-PAW — Aplikasi Daftar Film Interaktif (React + OMDb API)
+# SineLoka (`Tugas-8-PAW`) — Aplikasi Daftar Film Interaktif (React + OMDb API)
 
 Aplikasi web interaktif bertema **Daftar Film** menggunakan React, React Router, Axios, dan OMDb API.
 
